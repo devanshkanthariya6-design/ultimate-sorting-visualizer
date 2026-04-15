@@ -1,0 +1,64 @@
+body {
+  text-align: center;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+body::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #3b82f6;
+  filter: blur(150px);
+  opacity: 0.2;
+}
+.header {
+  display: flex;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 7vh;
+  text-align: center;
+  margin-top: 0%;
+}
+#array {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 300px;
+  margin: 20px;
+}
+
+.bar {
+  width: 6px;
+  margin: 1px;
+  background-color: blue;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 10px;
+}
+.controls {
+  margin-top: 10px;
+}
+
+input {
+  margin: 5px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+#info {
+  margin-top: 20px;
+}
